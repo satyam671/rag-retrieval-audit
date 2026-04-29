@@ -1,0 +1,52 @@
+[
+  {
+    "query": "What is the refund policy for digital products?",
+    "expected_chunk_ids": ["faq_chunk_0"],
+    "notes": "Customer FAQ — refund policy section"
+  },
+  {
+    "query": "How do I reset my API key?",
+    "expected_chunk_ids": ["api_chunk_0"],
+    "notes": "API documentation — authentication section"
+  },
+  {
+    "query": "What are the rate limits for the free tier?",
+    "expected_chunk_ids": ["api_chunk_1"],
+    "notes": "API documentation — rate limits section"
+  },
+  {
+    "query": "How do I cancel my subscription?",
+    "expected_chunk_ids": ["faq_chunk_1"],
+    "notes": "Customer FAQ — subscription section"
+  },
+  {
+    "query": "What payment methods are accepted?",
+    "expected_chunk_ids": ["faq_chunk_2"],
+    "notes": "Customer FAQ — billing section"
+  },
+  {
+    "query": "What is the data retention period?",
+    "expected_chunk_ids": ["privacy_chunk_0"],
+    "notes": "Privacy policy — data retention section"
+  },
+  {
+    "query": "How is my personal data used?",
+    "expected_chunk_ids": ["privacy_chunk_1"],
+    "notes": "Privacy policy — data usage section"
+  },
+  {
+    "query": "What authentication methods does the API support?",
+    "expected_chunk_ids": ["api_chunk_0"],
+    "notes": "API documentation — authentication section"
+  },
+  {
+    "query": "Can I export my data?",
+    "expected_chunk_ids": ["privacy_chunk_2"],
+    "notes": "Privacy policy — data export section"
+  },
+  {
+    "query": "Does the service work in the European Union?",
+    "expected_chunk_ids": [],
+    "notes": "Negative example — no specific chunk should answer this; tests false-positive rate"
+  }
+]
